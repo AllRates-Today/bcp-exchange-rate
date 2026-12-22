@@ -32,36 +32,36 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-18 by Banco Central del Paraguay — 26 rates. Updated 2026-12-18.</summary>
+<summary>Table as text: published 2026-12-21 by Banco Central del Paraguay — 26 rates. Updated 2026-12-22.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | PYG | reference | 1699.16 |
-| ARS | PYG | reference | 3.84 |
-| AUD | PYG | reference | 4027.96 |
-| BOB | PYG | reference | 531.15 |
-| BRL | PYG | reference | 1097.11 |
-| CAD | PYG | reference | 4322.04 |
-| CHF | PYG | reference | 7176.9 |
-| CLP | PYG | reference | 6.16 |
-| CNY | PYG | reference | 930.89 |
+| AED | PYG | reference | 1683.25 |
+| ARS | PYG | reference | 3.8 |
+| AUD | PYG | reference | 4009.92 |
+| BOB | PYG | reference | 526.16 |
+| BRL | PYG | reference | 1088.42 |
+| CAD | PYG | reference | 4291.86 |
+| CHF | PYG | reference | 7141.53 |
+| CLP | PYG | reference | 6.15 |
+| CNY | PYG | reference | 921.96 |
 | COP | PYG | reference | 1.81 |
-| DKK | PYG | reference | 891.17 |
-| EUR | PYG | reference | 6661.68 |
-| GBP | PYG | reference | 7969.17 |
-| JPY | PYG | reference | 38.59 |
-| MXN | PYG | reference | 311.48 |
-| NOK | PYG | reference | 623.72 |
-| NZD | PYG | reference | 3333.33 |
-| PEN | PYG | reference | 1796.76 |
-| SEK | PYG | reference | 591.12 |
-| SGD | PYG | reference | 4789.37 |
-| TWD | PYG | reference | 188.36 |
-| USD | PYG | reference | 6241.03 |
-| UYU | PYG | reference | 150.37 |
-| XAU | PYG | reference | 22656124.7 |
-| XDR | PYG | reference | 8295.58 |
-| ZAR | PYG | reference | 349.94 |
+| DKK | PYG | reference | 885.66 |
+| EUR | PYG | reference | 6620.75 |
+| GBP | PYG | reference | 7902.99 |
+| JPY | PYG | reference | 38.23 |
+| MXN | PYG | reference | 309.43 |
+| NOK | PYG | reference | 620.99 |
+| NZD | PYG | reference | 3317.49 |
+| PEN | PYG | reference | 1779.37 |
+| SEK | PYG | reference | 588.8 |
+| SGD | PYG | reference | 4751.69 |
+| TWD | PYG | reference | 187.1 |
+| USD | PYG | reference | 6182.42 |
+| UYU | PYG | reference | 149.51 |
+| XAU | PYG | reference | 22380978.64 |
+| XDR | PYG | reference | 8215.82 |
+| ZAR | PYG | reference | 348.89 |
 
 </details>
 
